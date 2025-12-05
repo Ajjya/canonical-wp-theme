@@ -1,0 +1,127 @@
+.share-icons .heateor_sss_svg {
+  margin: 8px;
+  display: flex !important;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.share-icons .heateor_sss_svg svg {
+  width: 32px !important;
+  height: auto !important;
+  display: none !important;
+}
+.share-icons .heateor_sss_svg {
+  background-position: center !important;
+  background-size: 24px 24px !important;
+  background-repeat: no-repeat !important;
+}
+.heateor_sss_button_twitter .heateor_sss_svg {
+  background-image: url(ss_img/default/twitter.svg) !important;
+}
+.heateor_sss_button_telegram .heateor_sss_svg {
+  background-image: url(ss_img/default/telegram.svg) !important;
+}
+.heateor_sss_whatsapp .heateor_sss_svg {
+  background-image: url(ss_img/default/whatsapp.svg) !important;
+}
+.heateor_sss_email .heateor_sss_svg {
+  background-image: url(ss_img/default/email.svg) !important;
+}
+.heateor_sss_more .heateor_sss_svg {
+  background-image: url(ss_img/default/more.svg) !important;
+}
+.heateor_sss_button_twitter:hover .heateor_sss_svg {
+  background-image: url(ss_img/active/twitter.svg) !important;
+  background-color: #fef3f1 !important;
+}
+.heateor_sss_button_telegram:hover .heateor_sss_svg {
+  background-image: url(ss_img/active/telegram.svg) !important;
+  background-color: #fef3f1 !important;
+}
+.heateor_sss_whatsapp:hover .heateor_sss_svg {
+  background-image: url(ss_img/active/whatsapp.svg) !important;
+  background-color: #fef3f1 !important;
+}
+.heateor_sss_email:hover .heateor_sss_svg {
+  background-image: url(ss_img/active/email.svg) !important;
+  background-color: #fef3f1 !important;
+}
+.heateor_sss_more:hover .heateor_sss_svg {
+  background-image: url(ss_img/active/more.svg) !important;
+  background-color: #fef3f1 !important;
+}
+/*.share-icons .heateor_sss_sharing_ul>a:hover{
+  background-color: #FEF3F1;
+}*/
+.share-icons .heateor_sss_sharing_ul > a:hover:after {
+  color: #ffd700 !important;
+}
+.share-icons .heateor_sss_sharing_ul > a::after {
+  content: attr(title);
+  display: block;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 12px;
+  line-height: 1.25;
+  color: #000000;
+  font-family: "Inter", sans-serif;
+  letter-spacing: 1px;
+  margin: 8px 0;
+}
+.share_with_link input {
+  border: 0;
+  background-color: transparent;
+}
+.share_with_link_title {
+  margin: 40px auto 10px auto;
+  text-align: center;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 15px;
+  text-align: center;
+  color: rgba(61, 90, 128, 0.5);
+}
+.share_with_link {
+  width: 100%;
+  max-width: 512px;
+  padding: 17px;
+  box-sizing: border-box;
+  background: rgba(157, 157, 157, 0.04);
+  border-radius: 16px;
+  margin: 15px auto;
+}
+.share_with_link input[type="url"] {
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 17px;
+  color: rgba(61, 90, 128, 0.5);
+  width: calc(100% - 40px);
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  outline: none;
+}
+.share_with_link input[type="button"] {
+  width: 24px;
+  cursor: pointer;
+  height: 24px;
+  background-image: url(ss_img/default/copy.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  margin-left: 5px;
+}
+.share_with_link input[type="button"]:hover {
+  background-image: url(ss_img/active/copy.svg);
+}
+/*.heateor_sss_svg{
+  width: 72px!important;
+  height: 72px!important;
+}*/
+.heateor_sss_sharing_ul a:hover .heateor_sss_svg {
+  background-color: #fffadf !important;
+}

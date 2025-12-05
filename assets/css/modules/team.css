@@ -1,0 +1,120 @@
+.team_section{
+	padding-top: var(--wp--preset--spacing--70);
+	padding-bottom: var(--wp--preset--spacing--70);
+}
+.team_section h2{
+	margin-bottom: 0.8em;
+}
+.team-columns{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: flex-start;
+	margin-bottom: 5rem;
+}
+.term_desc{
+	padding: 2rem 0;
+	font-weight: 500;
+	max-width: 900px;
+}
+.team-column{
+	width: calc(50% - 14px);
+}
+.team-group{
+	border: 2px solid var(--wp--preset--color--accent-3);
+	padding: 20px;
+	margin-bottom: 28px;
+}
+.team_photo{
+	height: 30rem;
+	background-color: var(--wp--preset--color--accent-2);
+	background-repeat: no-repeat;
+	background-position: 50% 0;
+	background-size: cover;
+	margin-bottom: 2rem;
+}
+.
+.team-group h4{
+	color: var(--wp--preset--color--accent-1);
+	font-weight: 400;
+	line-height: 1.2;
+	margin-bottom: 8px;
+}
+.position{
+	font-size: 1.5rem;
+	font-weight: 400;
+	line-height: 1.2;
+	color: var(--wp--preset--color--accent-2);
+	margin-bottom: 2rem;
+}
+.team_text p{
+	margin-top: 1.5rem;
+	margin-bottom: 0;
+	font-size: 1.25rem;
+	color: var(--wp--preset--color--accent-1);
+	font-weight: 400;
+	line-height: 1.65;
+}
+.hide_content_text .team_text{
+	display: none;
+}
+.team-group .showMoreContent{
+	width: 2rem;
+	height: 2rem;
+	background-image: url(../../img/arrow_team.svg);
+	background-repeat: no-repeat;
+	background-position: 0 50%;
+	background-size: contain;
+	display: block;
+	z-index: 3;
+}
+.hide_content_text .showMoreContent {
+  transform: rotate(90deg);
+  transform-origin: 50% 50%;
+}
+.team_item_content{
+	padding: 1rem 0;
+}
+
+/*1200px*/
+@media screen and (max-width: 75rem) {
+	.team-columns{
+		margin-bottom: 4rem;
+	}
+	.team-column{
+		width: calc(50% - 8px);
+	}
+	.team-group{
+		padding: 15px;
+		margin-bottom: 16px;
+	}
+	.team_photo{
+		height: 25vw;
+		margin-bottom: 1.5rem;
+	}
+
+	.position{
+		font-size: 1.25rem;
+		margin-bottom: 1.5em;
+	}
+	.team_text{
+		margin-top: 1em;
+		font-size: 1.125rem;
+	}
+}
+@media screen and (max-width: 781px) {
+	.team-columns{
+		display: block;
+		margin-bottom: 3rem;
+	}
+	    .team-column {
+        width: 100%;
+    }
+  .team_photo{
+		height: 52vw;
+		margin-bottom: 1.5rem;
+	}
+	.team_text{
+		font-size: 1rem;
+	}
+}

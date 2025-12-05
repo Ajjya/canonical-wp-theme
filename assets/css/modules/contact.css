@@ -1,0 +1,327 @@
+.contact_us_main{
+	padding-top: var(--wp--preset--spacing--70);
+    padding-bottom: var(--wp--preset--spacing--70);
+}
+.contact_us_main h2{
+	font-weight: 700;
+}
+.contact_content{
+	padding-top: var(--wp--preset--spacing--50);
+    padding-bottom: var(--wp--preset--spacing--50);
+    max-width: 1000px;
+}
+.map_wrap{
+	margin-bottom: var(--wp--preset--spacing--70);
+}
+.map_img{
+	width: 100%;
+	height: auto;
+}
+#mapContact{
+	width: 100%;
+	height: auto;
+}
+#mapContact circle:hover{
+	cursor: pointer;
+}
+.office_card{
+	background: var(--wp--preset--color--accent-1, #106073);
+	padding: 1rem;
+	color: #fff;
+	max-width: 22rem;
+	width: 30%;
+	box-shadow: rgba(34, 85, 97, 0.3) 0px 0px 0px 4px;
+	position: absolute;
+	z-index: 2;
+}
+.office_card .btn{
+    padding: 15px 45px 15px 15px;  
+    background-size: 15px auto;
+    background-position: right 20px center;
+}
+.office_address{
+	font-size: 13px;
+	margin-bottom: 8px;
+}
+.office_title{
+	font-weight: 700;
+	margin-bottom: 8px;
+}
+.map_wrap{
+	position: relative;
+}
+.office_card.hide_content_text{
+	display: none;
+}
+#location2Card{
+	bottom: 25%;
+    left: 56%;
+}
+#location1Card{
+	top: 32%;
+    left: 47%;
+}
+#location3Card{
+	top: 40%;
+    right: 30%;
+}
+#location5Card{
+	top: 38%;
+    left: 27%;
+}
+#location6Card{
+	top: 42%;
+    left: 15%;
+}
+#location4Card{
+	top: 22%;
+    left: 7%;
+}
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+textarea{
+	border: none;
+	outline: none;
+	border-bottom: 1px solid #C1C1C1;
+	width: 100%;
+	font-weight: 400;
+	line-height: 1.2;
+	padding: 1.25rem 0;
+}
+input[type="text"]:focus,
+input[type="tel"]:focus,
+input[type="email"]:focus,
+textarea:focus{
+	border-color: var(--wp--preset--color--accent-3);
+}
+textarea{
+	height: 6rem;
+}
+.textara_wrap{
+	margin-bottom: 2.1em;
+}
+.contact__form label{
+	display: none;
+}
+.input_wrap{
+	margin-bottom: 1.25rem;
+}
+.contact_wrap{
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	flex-wrap: wrap;
+	padding-bottom: 5rem;
+}
+.contact_us_info{
+	width: calc(100% - 35rem);
+	max-width: 900px;
+	display: flex;
+	justify-content: space-between;
+	align-items: stretch;
+	flex-wrap: wrap;
+}
+.form_wrap{
+	width: 32rem;
+}
+.contact_us_info_card{
+	width: 48.5%;
+	padding: 3rem;
+	border: 1px solid var(--wp--preset--color--accent-2);
+	line-height: 1.65;
+}
+.contact_address,
+.contact_phone{
+	margin-bottom: 1.65em;
+}
+.contact_us_info .contact_ln{
+	background-image: url(../../img/ln_origin.svg);
+}
+input.fe_error{
+	border-color: #E70000;
+	outline: #E70000;
+}
+.err_mes{
+	color: #E70000;
+	font-size: 13px;
+}
+/*Contact section*/
+.contact_us_section{
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	flex-wrap: wrap;
+	padding-top: var(--wp--preset--spacing--70);
+    padding-bottom: var(--wp--preset--spacing--70);
+    padding-left: var(--wp--preset--spacing--50);
+    padding-right: var(--wp--preset--spacing--50);
+}
+.contact_us_section .map_wrap{
+	width: 62%;
+	margin-right: 2%;
+}
+.contact_us_section .contact_wrap{
+	width: 36%;
+    max-width: calc(800px - 14%);
+    padding-bottom: 0;
+}
+.contact_us_section .form_wrap{
+	width: 100%;
+}
+.contact_us_section h2{
+	font-weight: 700;
+	margin-bottom: 0.75em;
+}
+.contact_us_section .map_wrap{
+	margin-bottom: 0;
+}
+@media screen and (max-width: 100rem) {
+	.contact_us_section .contact_wrap{
+		width: 36%;
+	    max-width: 600px;
+	}
+}
+/*1360px*/
+@media screen and (max-width: 85rem) {
+	.office_card{
+		padding: 0.75rem;
+	}
+	.office_card .btn{
+	    padding: 12px 40px 12px 12px;  
+	    background-size: 15px auto;
+	    background-position: right 15px center;
+	    font-size: 0.8rem;
+	}
+	.office_address{
+		font-size: 12px;
+		margin-bottom: 5px;
+	}
+	.office_title{
+		font-size: 15px;
+		margin-bottom: 5px;
+	}
+	.contact_us_info{
+		width: calc(100% - 28rem);
+	}
+	.form_wrap{
+		width: 25rem;
+	}
+	.contact_us_info_card{
+		width: 49%;
+		padding: 2rem;
+	}
+	.contact_us_section{
+		flex-direction: column;
+	}
+	.contact_us_section .map_wrap{
+		width: 100%;
+		margin-right: 0;
+	}
+	.contact_us_section .contact_wrap{
+		width: 100%;
+	}
+	.contact_us_section .form_wrap{
+		width: 100%;
+	}
+	.contact_us_section h2{
+		text-align: center;
+		margin: 0.75rem auto;
+	}
+	.contact_us_section .submit_btn_wrap{
+		text-align: center;
+	}
+	.contact_us_section .contact_wrap p{
+		text-align: center;
+	}
+}
+@media screen and (max-width: 75rem) {
+	.contact_us_info_card{
+		padding: 1rem;
+	}
+}
+@media screen and (max-width: 64rem) {
+	.office_card{
+		padding: 0.25rem;
+		width: 40%;
+		box-shadow: rgba(34, 85, 97, 0.3) 0px 0px 0px 3px;
+	}
+	.office_card .btn{
+	    padding: 10px 35px 10px 10px;  
+	    background-size: 15px auto;
+	    background-position: right 15px center;
+	    font-size: 0.7rem;
+	    
+	}
+	.office_address{
+		font-size: 11px;
+	}
+	.office_title{
+		font-size: 14px;
+	}
+	.contact_us_info_card{
+		width: 100%;
+	}
+	.contact_address, .contact_phone {
+	    margin-bottom: 1em;
+	}
+	.contact_social a {
+	    width: 1.5rem;
+	    height: 1.5rem;
+	    margin-top: 1rem;
+	}
+	input[type="text"], input[type="tel"], input[type="email"], textarea {
+	    padding: 1rem 0;
+	}
+
+
+
+}
+
+@media screen and (max-width: 781px) {
+	.office_card{
+		padding: 2px;
+		box-shadow: rgba(34, 85, 97, 0.3) 0px 0px 0px 2px;
+	}
+	.office_card .btn{
+	    padding: 8px 30px 8px 8px;  
+	    background-size: 12px auto;
+	    background-position: right 12px center;
+	    font-size: 8px;
+	}
+	.office_address{
+		font-size: 9px;
+		margin-bottom: 4px;
+	}
+	.office_title{
+		font-size: 12px;
+		margin-bottom: 4px;
+	}
+	.form_wrap,
+	.contact_us_info{
+		width: 100%;
+	}
+	.contact_us_info_card{
+		margin-top: 2rem;
+	}
+	input[type="text"], input[type="tel"], input[type="email"], textarea {
+	    padding: 10px 0;
+	}
+
+
+}
+@media screen and (max-width: 30rem) {
+
+	.office_card .btn{
+	    padding: 6px 24px 6px 6px;  	    
+	    font-size: 7xp;
+	}
+	.office_address{
+		font-size: 8px;
+		margin-bottom: 3px;
+	}
+	.office_title{
+		font-size: 10px;
+		margin-bottom: 3px;
+	}
+}

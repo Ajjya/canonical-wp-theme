@@ -1,0 +1,39 @@
+.socialfeed_section{
+	background-color: var(--wp--preset--color--alter-bg);
+	padding-top: var(--wp--preset--spacing--70);
+	padding-bottom: var(--wp--preset--spacing--70);
+}
+
+.social_head a {
+    text-decoration: none;
+    padding-right: 32px;
+    line-height: 20px;
+    background-image: url(../../img/arrow_right_green.svg);
+    background-position: 100% 50%;
+    background-size: auto 20px;
+    background-repeat: no-repeat;
+    font-weight: 700;
+}
+.social_head{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 3rem;
+}
+.socialfeed_section .sk_branding{
+	opacity: 0;
+}
+.socialfeed_section .sk-posts-header{
+/*	display: none;*/
+}
+/*.socialfeed_section .sk-post-item{
+	position: static !important;
+	width: 24% !important;
+}
+.socialfeed_section .sk-posts-masonry{
+	display: flex !important;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: flex-start;
+}*/
